@@ -1,6 +1,6 @@
 {
   "name": "@funeste38/beam",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Pipeline orchestration primitives for Funesterie and QFLUSH.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
