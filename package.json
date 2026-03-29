@@ -1,0 +1,39 @@
+{
+  "name": "@funeste38/beam",
+  "version": "1.0.1",
+  "description": "Pipeline orchestration primitives for Funesterie and QFLUSH.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "node test/smoke.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jEFFLEZ/beam.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jEFFLEZ/beam/issues"
+  },
+  "homepage": "https://github.com/jEFFLEZ/beam#readme",
+  "keywords": [
+    "beam",
+    "pipeline",
+    "funesterie",
+    "qflush",
+    "orchestrator",
+    "dragon-ball"
+  ],
+  "author": "funeste38",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
